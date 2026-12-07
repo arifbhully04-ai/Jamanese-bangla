@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Kotoba</string>
+    <string name="library_title">Kotoba Studio</string>
+    <string name="library_subtitle">Japanese to Bangla from your PDFs</string>
+    <string name="upload_pdf_cta">Upload Japanese PDF</string>
+    <string name="upload_photo_cta">Upload Vocabulary Photo</string>
+    <string name="extracting_pdf_title">Extracting Japanese vocabulary…</string>
+    <string name="extracting_pdf_subtitle">Reading %1$s and generating Bangla meanings</string>
+    <string name="empty_library_title">Your study shelf is empty</string>
+    <string name="empty_library_body">Upload any Japanese study PDF, textbook page, or word list. Kotoba extracts the vocabulary, adds Bangla meanings, and saves it locally on your device.</string>
+    <string name="saved_decks_header">Saved PDF Decks</string>
+    <string name="deck_start_quiz">Start Quiz</string>
+    <string name="deck_practice_mistakes">Practice Mistakes (%1$d)</string>
+    <string name="deck_add_word">Add Word</string>
+    <string name="deck_search_hint">Search Japanese, kana, romaji, or Bangla…</string>
+    <string name="quiz_mode_jp_to_bn">Select the Bangla meaning</string>
+    <string name="quiz_mode_bn_to_jp">Select the Japanese word</string>
+    <string name="quiz_listen">Listen</string>
+    <string name="quiz_replay">Replay</string>
+    <string name="quiz_continue">Continue</string>
+    <string name="quiz_practice_mistakes_again">Practice Mistakes Again</string>
+    <string name="quiz_again">Quiz Full Deck Again</string>
+    <string name="quiz_back_to_deck">Back to Deck</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Kotoba",
+  "description": "A Duolingo-inspired Japanese vocabulary trainer that extracts words from PDFs with Bangla meanings, audio pronunciation, and interactive bidirectional quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
